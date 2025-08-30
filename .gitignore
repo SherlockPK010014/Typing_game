@@ -1,0 +1,44 @@
+# ---- Java/Build ----
+*.class
+*.log
+*.ctxt
+hs_err_pid*
+replay_*.log
+
+# Maven
+target/
+!.mvn/wrapper/maven-wrapper.jar
+.mvn/wrapper/maven-wrapper.properties
+
+# Gradle
+.gradle/
+build/
+**/out/
+gradle-app.setting
+!gradle/wrapper/gradle-wrapper.jar
+
+# IDE
+# IntelliJ / Android Studio
+.idea/
+*.iml
+out/
+
+# VS Code
+.vscode/
+
+# NetBeans
+nbproject/private/
+build/
+nbbuild/
+dist/
+nbdist/
+.nb-gradle/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Java tooling
+.checkstyle/
+.pmd/
+spotbugsXml.xml
